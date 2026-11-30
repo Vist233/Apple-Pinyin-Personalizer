@@ -1,0 +1,99 @@
+{
+  "scope": "Bridge-profile before/after scores; separate shared-lexicon and text-replacement registration checks",
+  "platform": {
+    "system": "macOS 27.2",
+    "architecture": "Apple Silicon",
+    "input": "Apple Simplified Chinese full pinyin"
+  },
+  "cohorts": {
+    "seen_corpus": {
+      "samples": 3440,
+      "before": {
+        "total": 3440,
+        "top1_correct": 2869,
+        "top1_accuracy": 0.8340116279069767,
+        "character_error_rate": 0.029470104845565316
+      },
+      "after": {
+        "total": 3440,
+        "top1_correct": 3226,
+        "top1_accuracy": 0.9377906976744186,
+        "character_error_rate": 0.011051289317086993
+      }
+    },
+    "held_out": {
+      "samples": 1786,
+      "before": {
+        "total": 1786,
+        "top1_correct": 1438,
+        "top1_accuracy": 0.8051511758118701,
+        "character_error_rate": 0.037117759725249326
+      },
+      "after": {
+        "total": 1786,
+        "top1_correct": 1443,
+        "top1_accuracy": 0.8079507278835386,
+        "character_error_rate": 0.036523347202958856
+      }
+    },
+    "synthetic_controls": {
+      "samples": 50,
+      "before": {
+        "total": 50,
+        "top1_correct": 50,
+        "top1_accuracy": 1.0,
+        "character_error_rate": 0.0
+      },
+      "after": {
+        "total": 50,
+        "top1_correct": 50,
+        "top1_accuracy": 1.0,
+        "character_error_rate": 0.0
+      }
+    }
+  },
+  "replay": {
+    "unique_targets": 392,
+    "before_top1_correct": 0,
+    "after_top1_correct": 391
+  },
+  "seen_changes": {
+    "improved": 417,
+    "regressed": 60,
+    "net_correct_gain": 357
+  },
+  "final_evaluation_changed_persisted_files": false,
+  "persistence_verified": "Bridge profile in a fresh process; separate shared-lexicon and replacement-store registration",
+  "not_verified": [
+    "system reboot",
+    "iPhone behavior",
+    "cross-device model synchronization",
+    "long-term retention",
+    "active GUI ranking equivalence to bridge scores"
+  ],
+  "public_artifacts": "source, synthetic controls, aggregate metrics; no private text or learning-state files",
+  "shared_lexicon_deployment": {
+    "attempted": 100,
+    "registered": 96,
+    "net_new_pairs": 95,
+    "quiesced_baseline_pairs": 2841,
+    "baseline_pairs_retained": 2841,
+    "final_pairs": 2936
+  },
+  "full_diary_supplement": {
+    "source_files": 96,
+    "unique_targets_registered": 9235,
+    "original_replacements": 9,
+    "original_replacements_retained": 9,
+    "final_replacements": 9244,
+    "learned_pairs_before": 2936,
+    "learned_pairs_after": 2936,
+    "learned_pairs_missing": 0,
+    "alternative_codes": 162,
+    "source_hashes_unchanged": true,
+    "possible_cloud_sync_explicitly_authorized": true,
+    "cloud_delivery_measured": false,
+    "gui_prediction_measured": false,
+    "application_service_matches": 9235
+  }
+}

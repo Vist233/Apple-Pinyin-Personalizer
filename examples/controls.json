@@ -1,0 +1,252 @@
+[
+  {
+    "id": "control-00",
+    "target": "今天天气很好",
+    "pinyin": "jintiantianqihenhao"
+  },
+  {
+    "id": "control-01",
+    "target": "明天早上见",
+    "pinyin": "mingtianzaoshangjian"
+  },
+  {
+    "id": "control-02",
+    "target": "我们一起吃饭",
+    "pinyin": "womenyiqichifan"
+  },
+  {
+    "id": "control-03",
+    "target": "下午开会讨论",
+    "pinyin": "xiawukaihuitaolun"
+  },
+  {
+    "id": "control-04",
+    "target": "请稍等一下",
+    "pinyin": "qingshaodengyixia"
+  },
+  {
+    "id": "control-05",
+    "target": "谢谢你的帮助",
+    "pinyin": "xiexienidebangzhu"
+  },
+  {
+    "id": "control-06",
+    "target": "祝你生日快乐",
+    "pinyin": "zhunishengrikuaile"
+  },
+  {
+    "id": "control-07",
+    "target": "周末有什么安排",
+    "pinyin": "zhoumoyoushenmeanpai"
+  },
+  {
+    "id": "control-08",
+    "target": "这个问题很重要",
+    "pinyin": "zhegewentihenzhongyao"
+  },
+  {
+    "id": "control-09",
+    "target": "我已经到家了",
+    "pinyin": "woyijingdaojiale"
+  },
+  {
+    "id": "control-10",
+    "target": "记得按时吃饭",
+    "pinyin": "jideanshichifan"
+  },
+  {
+    "id": "control-11",
+    "target": "晚上早点休息",
+    "pinyin": "wanshangzaodianxiuxi"
+  },
+  {
+    "id": "control-12",
+    "target": "今天工作很顺利",
+    "pinyin": "jintiangongzuohenshunli"
+  },
+  {
+    "id": "control-13",
+    "target": "请把文件发给我",
+    "pinyin": "qingbawenjianfageiwo"
+  },
+  {
+    "id": "control-14",
+    "target": "我正在回家的路上",
+    "pinyin": "wozhengzaihuijiadelushang"
+  },
+  {
+    "id": "control-15",
+    "target": "下雨记得带伞",
+    "pinyin": "xiayujidedaisan"
+  },
+  {
+    "id": "control-16",
+    "target": "这本书很有意思",
+    "pinyin": "zhebenshuhenyouyisi"
+  },
+  {
+    "id": "control-17",
+    "target": "我们下次再聊",
+    "pinyin": "womenxiacizailiao"
+  },
+  {
+    "id": "control-18",
+    "target": "请问现在几点",
+    "pinyin": "qingwenxianzaijidian"
+  },
+  {
+    "id": "control-19",
+    "target": "今天是星期一",
+    "pinyin": "jintianshixingqiyi"
+  },
+  {
+    "id": "control-20",
+    "target": "明天还有事情",
+    "pinyin": "mingtianhaiyoushiqing"
+  },
+  {
+    "id": "control-21",
+    "target": "这个地方很漂亮",
+    "pinyin": "zhegedifanghenpiaoliang"
+  },
+  {
+    "id": "control-22",
+    "target": "我想喝一杯水",
+    "pinyin": "woxiangheyibeishui"
+  },
+  {
+    "id": "control-23",
+    "target": "你最近怎么样",
+    "pinyin": "nizuijinzenmeyang"
+  },
+  {
+    "id": "control-24",
+    "target": "祝你一路顺风",
+    "pinyin": "zhuniyilushunfeng"
+  },
+  {
+    "id": "control-25",
+    "target": "我们保持联系",
+    "pinyin": "womenbaochilianxi"
+  },
+  {
+    "id": "control-26",
+    "target": "我已经收到消息",
+    "pinyin": "woyijingshoudaoxiaoxi"
+  },
+  {
+    "id": "control-27",
+    "target": "需要提前预约",
+    "pinyin": "xuyaotiqianyuyue"
+  },
+  {
+    "id": "control-28",
+    "target": "请确认会议时间",
+    "pinyin": "qingquerenhuiyishijian"
+  },
+  {
+    "id": "control-29",
+    "target": "这个方法可以使用",
+    "pinyin": "zhegefangfakeyishiyong"
+  },
+  {
+    "id": "control-30",
+    "target": "我需要考虑一下",
+    "pinyin": "woxuyaokaolvyixia"
+  },
+  {
+    "id": "control-31",
+    "target": "我们明天再说",
+    "pinyin": "womenmingtianzaishuo"
+  },
+  {
+    "id": "control-32",
+    "target": "今天有点累了",
+    "pinyin": "jintianyoudianleile"
+  },
+  {
+    "id": "control-33",
+    "target": "我马上就过来",
+    "pinyin": "womashangjiuguolai"
+  },
+  {
+    "id": "control-34",
+    "target": "这件事情已经完成",
+    "pinyin": "zhejianshiqingyijingwancheng"
+  },
+  {
+    "id": "control-35",
+    "target": "请注意身体健康",
+    "pinyin": "qingzhuyishentijiankang"
+  },
+  {
+    "id": "control-36",
+    "target": "我想买一本书",
+    "pinyin": "woxiangmaiyibenshu"
+  },
+  {
+    "id": "control-37",
+    "target": "这个菜很好吃",
+    "pinyin": "zhegecaihenhaochi"
+  },
+  {
+    "id": "control-38",
+    "target": "我们一起出去走走",
+    "pinyin": "womenyiqichuquzouzou"
+  },
+  {
+    "id": "control-39",
+    "target": "我已经准备好了",
+    "pinyin": "woyijingzhunbeihaole"
+  },
+  {
+    "id": "control-40",
+    "target": "现在可以开始了",
+    "pinyin": "xianzaikeyikaishile"
+  },
+  {
+    "id": "control-41",
+    "target": "今天晚上吃什么",
+    "pinyin": "jintianwanshangchishenme"
+  },
+  {
+    "id": "control-42",
+    "target": "请把门关上",
+    "pinyin": "qingbamenguanshang"
+  },
+  {
+    "id": "control-43",
+    "target": "我明白你的意思",
+    "pinyin": "womingbainideyisi"
+  },
+  {
+    "id": "control-44",
+    "target": "这个结果很不错",
+    "pinyin": "zhegejieguohenbucuo"
+  },
+  {
+    "id": "control-45",
+    "target": "我正在学习中文",
+    "pinyin": "wozhengzaixuexizhongwen"
+  },
+  {
+    "id": "control-46",
+    "target": "你可以再说一遍吗",
+    "pinyin": "nikeyizaishuoyibianma"
+  },
+  {
+    "id": "control-47",
+    "target": "这是一件好事情",
+    "pinyin": "zheshiyijianhaoshiqing"
+  },
+  {
+    "id": "control-48",
+    "target": "请问洗手间在哪里",
+    "pinyin": "qingwenxishoujianzainali"
+  },
+  {
+    "id": "control-49",
+    "target": "我需要一张发票",
+    "pinyin": "woxuyaoyizhangfapiao"
+  }
+]

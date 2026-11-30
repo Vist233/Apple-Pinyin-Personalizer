@@ -1,0 +1,21 @@
+# Apple Pinyin Personalizer
+
+> Local supervised corpus replay for Apple's built-in Simplified Chinese Pinyin input method. Experimental private-API tool with bridge-profile adaptation and separately verified additive dictionaries and explicit privacy boundaries.
+
+## Start
+
+- [README](README.md): scope, measured outcomes, compatibility, and CLI workflow.
+- [AI skill](SKILL.md): authorized execution, input discovery, reviewed feedback, and completion criteria.
+
+## Mechanism and evidence
+
+- [Full-diary additive dictionary](docs/full-diary-dictionary.md): 9,235 registered mappings, retained original words, collision codes, backups, and explicit possible-cloud-sync consent.
+
+- [How it works and pitfalls](docs/how-it-works-and-pitfalls.md): native selection feedback, private-mode measurement, physical events, persistence, and lexicon capacity.
+- [Results and protocol](docs/results.md): seen/held-out/control results, regressions, and limits.
+- [Aggregate results](docs/results.json): numeric summary without private source records.
+- [Privacy and release checks](docs/privacy-and-release.md): external runtime data and a clean shareable tree.
+
+## Scope
+
+Verified learning: macOS 27.2, Apple Silicon, Simplified Chinese full pinyin. No public model-training API, weight fine-tuning, iPhone support, cloud inference, or cross-device learning claim.

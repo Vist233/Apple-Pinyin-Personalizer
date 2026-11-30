@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "apple-input-personalization"
+version = "0.1.0"
+description = "Local corpus replay and measured personalization for Apple's Simplified Chinese Pinyin input method"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["pypinyin==0.55.0"]
+license = {text = "MIT"}
+keywords = ["macos", "chinese-input-method", "pinyin", "personalization", "inputmethodkit", "local-first"]
+
+[project.scripts]
+ime-personalizer = "apple_input_personalization.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.data-files]
+"share/apple-input-personalization/native" = ["native/engine.m", "native/appkit-probe.swift", "native/tokenize.swift", "native/replacements.m", "native/check-replacements.swift"]
+"share/apple-input-personalization/examples" = ["examples/controls.json"]
